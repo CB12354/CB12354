@@ -1,5 +1,11 @@
-## Hi there 👋
+## Cameron Berryman
 
+I am an undergraduate student at the University of Virginia's School of Data Science. 
+
+Some projects I have worked on in the past include:  
+Systems 1 class final project: [EDA Dashboard](https://github.com/CB12354/eda-dash)  
+Design 1 class final project: [Wordle Etymology](https://github.com/CB12354/ds2023final)  
+Internship project with The Steward School: Address Standardization Tool (Not on GH - organized database of addresses with inconsistent formatting)
 <!--
 **CB12354/CB12354** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
